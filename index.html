@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MercadoVentas: proyecto personal para organizar y exportar ventas de Mercado Libre a Excel.">
+  <title>MercadoVentas | Gestión de ventas a Excel</title>
+  <style>
+    :root{--navy:#092957;--blue:#0759c7;--yellow:#ffd400;--ink:#10264a;--muted:#5c6b82;--pale:#eef4ff}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7f9fd}
+    header{background:var(--navy);color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:800}.brand-mark{width:42px;height:42px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;color:var(--navy);font-size:23px}
+    nav a{color:white;text-decoration:none;margin-left:24px;font-size:14px}
+    .hero{background:linear-gradient(115deg,#0648a5,#0874df);color:white;padding:76px 7% 82px}
+    .hero-inner{max-width:1100px;margin:auto}.eyebrow{color:#ffe36a;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(38px,6vw,64px);line-height:1.04;margin:16px 0}.hero p{font-size:20px;line-height:1.55;max-width:720px;color:#edf4ff}
+    .notice{display:inline-block;margin-top:18px;padding:10px 14px;border:1px solid #9bc5ff;border-radius:8px;background:#ffffff18;font-size:13px}
+    main{max-width:1100px;margin:-34px auto 0;padding:0 22px 60px}
+    .features{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .feature,.panel{background:white;border:1px solid #e4eaf4;border-radius:15px;padding:23px;box-shadow:0 8px 25px #17345c0b}
+    .ico{font-size:28px}.feature h2{font-size:17px;margin:12px 0 8px}.feature p{font-size:14px;line-height:1.5;color:var(--muted);margin:0}
+    .section{padding-top:55px}.section h2{font-size:30px;margin:0 0 12px}.lead{color:var(--muted);line-height:1.6;max-width:760px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}.step{background:var(--pale);padding:22px;border-radius:13px}.num{background:var(--blue);color:white;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-weight:bold}.step h3{font-size:16px}.step p{font-size:14px;color:var(--muted);line-height:1.5}
+    .panel{margin-top:28px;display:flex;align-items:center;justify-content:space-between;gap:24px}.panel strong{font-size:19px}.panel p{color:var(--muted);line-height:1.5}
+    footer{background:var(--navy);color:#d9e5f7;padding:25px 7%;font-size:13px;text-align:center}
+    @media(max-width:760px){header{padding:15px 5%}nav{display:none}.features{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.hero{padding:60px 6% 70px}.panel{display:block}}
+    @media(max-width:420px){.features{grid-template-columns:1fr}.brand{font-size:20px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="brand-mark">↔</span><span>Mercado<span style="color:var(--yellow)">Ventas</span></span></div>
+  <nav><a href="#funciones">Características</a><a href="#como-funciona">Cómo funciona</a><a href="#estado">Estado del proyecto</a></nav>
+</header>
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Proyecto de gestión y automatización</div>
+    <h1>Mercado<span style="color:var(--yellow)">Ventas</span></h1>
+    <p>Una herramienta en desarrollo para organizar las ventas de Mercado Libre y preparar reportes ordenados en Excel, reduciendo el ingreso manual de pedidos.</p>
+    <div class="notice">Proyecto personal en desarrollo · No es un servicio oficial de Mercado Libre</div>
+  </div>
+</section>
+<main>
+  <section id="funciones" class="features">
+    <article class="feature"><div class="ico">↻</div><h2>Sincronización de ventas</h2><p>Consulta de pedidos mediante autorización de la cuenta del vendedor.</p></article>
+    <article class="feature"><div class="ico">▦</div><h2>Excel organizado</h2><p>Exportación de pedidos y productos a una planilla estructurada.</p></article>
+    <article class="feature"><div class="ico">▥</div><h2>Resumen y control</h2><p>Organización por fecha, número de venta, producto, cantidad y valores.</p></article>
+    <article class="feature"><div class="ico">🔒</div><h2>Acceso autorizado</h2><p>Conexión mediante los mecanismos de autorización de Mercado Libre.</p></article>
+  </section>
+  <section id="como-funciona" class="section">
+    <h2>¿Cómo se espera que funcione?</h2>
+    <p class="lead">El objetivo es que el vendedor autorice la conexión una vez y pueda actualizar su planilla con las ventas nuevas, evitando registros duplicados.</p>
+    <div class="steps">
+      <article class="step"><div class="num">1</div><h3>Conectar la cuenta</h3><p>Autorizar el acceso a los datos de ventas desde Mercado Libre.</p></article>
+      <article class="step"><div class="num">2</div><h3>Importar pedidos</h3><p>Consultar las ventas y ordenar los productos incluidos en cada pedido.</p></article>
+      <article class="step"><div class="num">3</div><h3>Exportar a Excel</h3><p>Generar una planilla que pueda actualizarse con nuevas ventas.</p></article>
+    </div>
+  </section>
+  <section id="estado" class="section">
+    <div class="panel">
+      <div><strong>Estado: desarrollo inicial</strong><p>MercadoVentas es un proyecto personal en etapa de construcción. Las funciones descritas son objetivos del desarrollo y aún no se ofrecen como servicio operativo.</p></div>
+      <div style="font-size:42px" aria-hidden="true">📊</div>
+    </div>
+  </section>
+</main>
+<footer>MercadoVentas · Proyecto independiente. Mercado Libre es una marca de sus respectivos titulares.</footer>
+</body>
+</html>
